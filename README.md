@@ -8,18 +8,6 @@
 
 ---
 
-## 📸 Screenshots
-
-<div align="center">
-  <img src="public/screenshots/home-preview.png" alt="VoxRead Home Library" width="85%" />
-  <p><em>VoxRead Library & 3D Interactive Books</em></p>
-  <br/>
-  <img src="public/screenshots/voice-chat-preview.png" alt="VoxRead Voice Session" width="85%" />
-  <p><em>Real-Time Voice Assistant & Live Transcription</em></p>
-</div>
-
----
-
 ## ✨ Features
 
 - **🎙️ Real-Time Voice Chat:** Talk to books verbally with natural cadence and low-latency voice responses using **Vapi AI**.
